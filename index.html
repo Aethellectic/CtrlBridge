@@ -9,10 +9,25 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style>
 /* 品牌字體 Aethellectic Sans：英文、數字、基本符號；其他字元（中文、°…）由後面的字體補上 */
+/* 品牌字體三種粗細（和 App 5.14.2 一樣）：400＝筆畫 80、500＝100、700＝128。內文用 500（App 預設「中等」） */
 @font-face {
   font-family: "Aethellectic Sans";
   src: url("fonts/AethellecticSans-Regular.woff") format("woff"), url("fonts/AethellecticSans-Regular.ttf") format("truetype");
   font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aethellectic Sans";
+  src: url("fonts/AethellecticSans-Medium.woff") format("woff"), url("fonts/AethellecticSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aethellectic Sans";
+  src: url("fonts/AethellecticSans-Bold.woff") format("woff"), url("fonts/AethellecticSans-Bold.ttf") format("truetype");
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -49,6 +64,7 @@ body {
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font-body);
+  font-weight: 500;
   font-size: 1rem;
   line-height: 1.7;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
@@ -73,10 +89,10 @@ h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.9rem
   display: flex; gap: 0.75rem; align-items: flex-start;
 }
 .summary svg { flex: none; margin-top: 0.2rem; color: var(--on-device); }
-.summary p { margin: 0; font-weight: 500; }
+.summary p { margin: 0; font-weight: 600; }
 section { display: flex; flex-direction: column; gap: 0.75rem; }
 h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; margin: 0; display: flex; gap: 0.6rem; align-items: baseline; text-wrap: balance; }
-h2 .n { font-family: var(--font-body); font-variant-numeric: tabular-nums; font-size: 0.875rem; color: var(--accent); font-weight: 500; }
+h2 .n { font-family: var(--font-body); font-variant-numeric: tabular-nums; font-size: 0.875rem; color: var(--accent); font-weight: 600; }
 h3 { font-size: 1rem; font-weight: 600; margin: 0.5rem 0 0; }
 p { margin: 0; max-width: 65ch; }
 ul { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; max-width: 65ch; }
@@ -86,7 +102,7 @@ table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: 0.9
 th, td { text-align: left; vertical-align: top; padding: 0.75rem 1rem; border-bottom: 1px solid var(--line); }
 tr:last-child td { border-bottom: 0; }
 th { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-td:first-child { font-weight: 500; width: 32%; }
+td:first-child { font-weight: 600; width: 32%; }
 .pill {
   display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.03em;
   color: var(--on-device); background: var(--on-device-soft); border-radius: 999px; padding: 0.05rem 0.55rem; margin-bottom: 0.3rem;
